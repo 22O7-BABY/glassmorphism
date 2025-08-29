@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+  almendra-regular
+  font-family: "Almendra", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+html{
+    min-height: 100vh;
+    background-image:url(./img/FB_IMG_1752568161074.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+body{
+    backdrop-filter: blur(30px);
+    min-height: 100vh;
+}
+nav{
+    background-color: rgba(255, 255, 255, 0.258);
+    backdrop-filter: (20px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.049);
+}
+.nav--logo{
+    width: 70px;
+    height: auto;
+}
+nav  ul{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.links{
+    text-decoration: none;
+    color:white;
+    font-size: 18px;
+}
+
+.links:hover{
+    color: aqua;
+    text-shadow: 0px 2px 10px ;
+
+}
+
+.social-links a i {
+    color: #fefefe;
+    font-size: 20px;
+    transition: all 0.4s ease-in-out;
+}
+
+
+.social-links a i:hover {
+    color: red;
+    transform: scale(1.2em 1.2em);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.132);
+
+}
+
+.social-links{
+    background-color: rgba(255, 255, 255, 0.156);
+    padding: 4px 10px;
+    border-radius: 6px;
+    display: flex;
+    gap: 1em;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.085);
+}
